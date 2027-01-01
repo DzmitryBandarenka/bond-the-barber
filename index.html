@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOND THE BARBER: барбер в Минске, метро Петровщина</title>
+<meta name="description" content="BOND THE BARBER: мужские стрижки, коррекция и бритьё бороды, тонировка, комплекс. Барбер в Минске, метро Петровщина. Запись через форму или директ Instagram.">
+<meta name="theme-color" content="#0d0d10">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BOND THE BARBER: барбер в Минске, метро Петровщина">
+<meta property="og:description" content="Стрижка, борода, тонировка, комплекс. Барбер в Минске у метро Петровщина.">
+<meta property="og:image" content="imgweb/bond_hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="imgweb/bond_logo.webp">
+<link rel="apple-touch-icon" href="imgweb/bond_logo.webp">
+<style>
+  :root{
+    --bg:#0d0d10;
+    --bg2:#131317;
+    --panel:#17171c;
+    --panel2:#1d1d23;
+    --line:rgba(255,255,255,.09);
+    --text:#f2efe9;
+    --muted:#a9a49a;
+    --gold:#c9962f;
+    --gold2:#e6bc5c;
+    --copper:#a9703b;
+    --ok:#4fbf7a;
+    --radius:16px;
+    --serif:Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+    overflow-x:hidden;max-width:100%;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .eyebrow{
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);
+    font-weight:700;display:flex;align-items:center;gap:10px;margin-bottom:18px;
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);opacity:.7}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+  h1{font-size:clamp(38px,6vw,74px)}
+  h2{font-size:clamp(28px,3.6vw,46px)}
+  h3{font-size:21px}
+  .lead{color:var(--muted);font-size:clamp(16px,1.5vw,19px);max-width:62ch}
+  .gold{color:var(--gold2)}
+  section{padding:clamp(58px,8vw,110px) 0;position:relative}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;justify-content:center;
+    padding:15px 28px;border-radius:999px;font-weight:700;font-size:15px;
+    letter-spacing:.04em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s ease,box-shadow .25s ease,background .25s ease,color .25s;
+    font-family:inherit;
+  }
+  .btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1408;box-shadow:0 10px 26px -12px rgba(201,150,47,.9)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(201,150,47,1)}
+  .btn-ghost{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.02)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+  .btn-sm{padding:11px 20px;font-size:13px}
+
+  /* ---------- шапка ---------- */
+  header{
+    position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);
+    background:rgba(13,13,16,.78);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:74px}
+  .logo{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-size:19px;letter-spacing:.12em}
+  .logo img{width:38px;height:38px;border-radius:50%;border:1px solid rgba(201,150,47,.45);object-fit:cover}
+  .logo b{color:var(--gold2);font-weight:400}
+  .nav-links{display:flex;gap:26px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .nav-links a:hover{color:var(--gold2)}
+  .nav .btn{white-space:nowrap}
+  @media(max-width:980px){.nav-links{display:none}}
+  @media(max-width:400px){.logo{font-size:16px;letter-spacing:.06em}.logo img{width:32px;height:32px}}
+
+  /* ---------- первый экран ---------- */
+  .hero{padding-top:clamp(40px,6vw,80px);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,60px);align-items:center}
+  .hero h1 span{color:var(--gold2)}
+  .hero .lead{margin:22px 0 30px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-img{
+    position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 40px 90px -40px rgba(0,0,0,.95);
+  }
+  .hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 28%}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 48%,rgba(10,10,12,.72))}
+  .hero-badge{
+    position:absolute;left:18px;bottom:18px;z-index:2;display:flex;gap:18px;align-items:center;
+    background:rgba(13,13,16,.82);border:1px solid var(--line);border-radius:14px;padding:12px 18px;backdrop-filter:blur(8px);
+  }
+  .hero-badge b{color:var(--gold2);font-size:20px;font-family:var(--serif);display:block;line-height:1.15}
+  .hero-badge small{color:var(--muted);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-top:3px}
+  .hero-badge img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 52px;border:1px solid rgba(201,150,47,.4)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;border-top:1px solid var(--line);padding-top:24px}
+  .stats div b{display:block;font-family:var(--serif);font-size:30px;color:var(--gold2)}
+  .stats div small{color:var(--muted);font-size:13px}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-img img{aspect-ratio:4/3}}
+
+  /* ---------- бегущая строка ---------- */
+  .marquee{border-block:1px solid var(--line);background:var(--bg2);padding:16px 0;overflow:hidden}
+  .marquee-inner{display:flex;gap:36px;white-space:nowrap;animation:slide 26s linear infinite;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+  .marquee-inner span{color:var(--gold2)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- услуги ---------- */
+  .sect-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease,border-color .25s ease,box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-5px);border-color:rgba(201,150,47,.5);box-shadow:0 30px 60px -34px rgba(0,0,0,1)}
+  .card img{aspect-ratio:16/11;object-fit:cover;width:100%;filter:saturate(1.02)}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card-body h3{font-size:20px}
+  .card-body p{color:var(--muted);font-size:14.5px;flex:1}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:14px}
+  .price{font-family:var(--serif);font-size:24px;color:var(--gold2);text-align:right}
+  .price small{color:var(--muted);font-family:inherit;font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block}
+  .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);border:1px solid rgba(169,112,59,.4);border-radius:999px;padding:5px 11px}
+  .card-top{position:relative}
+  .card-top .tag{position:absolute;top:12px;left:12px;background:rgba(13,13,16,.8);backdrop-filter:blur(6px)}
+
+  /* ---------- косметика ---------- */
+  .shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:820px){.shelf{grid-template-columns:1fr}}
+  .item{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px}
+  .item h3{font-size:20px}
+  .item p{color:var(--muted);font-size:14.5px;flex:1}
+  .item .q{color:var(--gold2);font-family:var(--serif);font-size:19px}
+
+  /* ---------- шаги ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+  @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+  .step::before{
+    counter-increment:s;content:"0" counter(s);
+    font-family:var(--serif);font-size:34px;color:rgba(201,150,47,.45);display:block;margin-bottom:10px;
+  }
+  .step h3{font-size:19px;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:14.5px}
+
+  /* ---------- мастер ---------- */
+  .master{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,4vw,56px);align-items:center}
+  @media(max-width:860px){.master{grid-template-columns:1fr}}
+  .master-photo{position:relative}
+  .master-photo img{border-radius:20px;border:1px solid var(--line);aspect-ratio:1;object-fit:cover;width:100%}
+  .master-photo .seal{
+    position:absolute;right:-14px;bottom:-14px;width:112px;height:112px;border-radius:50%;
+    border:1px solid rgba(201,150,47,.5);box-shadow:0 16px 40px -18px rgba(0,0,0,.95);object-fit:cover;background:var(--bg);
+  }
+  @media(max-width:520px){.master-photo .seal{width:84px;height:84px;right:-8px;bottom:-8px}}
+  .master ul{list-style:none;display:grid;gap:12px;margin:24px 0 0}
+  .master li{display:flex;gap:12px;color:var(--muted);font-size:15.5px}
+  .master li::before{content:"";flex:0 0 7px;height:7px;margin-top:9px;border-radius:50%;background:var(--gold)}
+
+  /* ---------- галерея ---------- */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr)}}
+  .gal figure{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);margin:0}
+  .gal img{aspect-ratio:1;object-fit:cover;transition:transform .5s ease}
+  .gal figure:hover img{transform:scale(1.06)}
+  .gal figcaption{
+    position:absolute;inset:auto 0 0 0;padding:14px;font-size:13px;letter-spacing:.06em;
+    background:linear-gradient(transparent,rgba(10,10,12,.92));color:#e8e3d9;
+  }
+  .ig-link{margin-top:26px;display:flex;justify-content:center}
+
+  /* ---------- отзывы ---------- */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:900px){.reviews{grid-template-columns:1fr}}
+  .review{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .review p{color:#ded9d0;font-size:15.5px;margin-bottom:18px}
+  .review .who{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+  .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--copper));display:grid;place-items:center;color:#1a1408;font-weight:700}
+  .who b{display:block;font-size:15px}
+  .who small{color:var(--muted);font-size:12.5px}
+  .stars{color:var(--gold2);letter-spacing:3px;font-size:14px;margin-bottom:12px}
+
+  /* ---------- запись ---------- */
+  #booking{background:linear-gradient(180deg,var(--bg),#101014 40%,var(--bg))}
+  .book-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:start}
+  .book-grid>*{min-width:0}
+  .panel{min-width:0}
+  @media(max-width:980px){.book-grid{grid-template-columns:1fr}}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+  .panel h3{margin-bottom:6px}
+  .panel .hint{color:var(--muted);font-size:14px;margin-bottom:20px}
+  .field{margin-bottom:20px}
+  .field label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{
+    border:1px solid var(--line);background:rgba(255,255,255,.02);color:#ded9d0;
+    padding:10px 16px;border-radius:999px;font-size:14px;cursor:pointer;transition:.18s;font-family:inherit;
+  }
+  .chip:hover{border-color:rgba(201,150,47,.6)}
+  .chip.active{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1408;border-color:transparent;font-weight:700}
+  .chip small{opacity:.75;font-weight:400}
+  .days{display:flex;flex-wrap:wrap;gap:10px;max-width:100%;min-width:0;padding-bottom:6px}
+  .day{
+    flex:1 0 74px;max-width:120px;text-align:center;border:1px solid var(--line);background:rgba(255,255,255,.02);
+    border-radius:14px;padding:12px 6px;cursor:pointer;transition:.18s;font-family:inherit;color:#ded9d0;
+  }
+  .day:hover{border-color:rgba(201,150,47,.6)}
+  .day.active{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1408;border-color:transparent}
+  .day b{display:block;font-size:19px;font-family:var(--serif)}
+  .day span{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+  .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+  .slot{
+    padding:11px 6px;text-align:center;border-radius:11px;border:1px solid var(--line);
+    background:rgba(255,255,255,.02);cursor:pointer;font-size:14.5px;transition:.16s;font-family:inherit;color:#ded9d0;
+  }
+  .slot:hover:not(:disabled){border-color:var(--gold);color:var(--gold2)}
+  .slot.active{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1408;font-weight:700;border-color:transparent}
+  .slot:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+  input,textarea,select{
+    width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px;color:var(--text);font-size:16px;font-family:inherit;transition:.18s;
+  }
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold);background:#0f0f13}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:620px){.form-row{grid-template-columns:1fr}}
+  .err{color:#e07a6a;font-size:13px;margin-top:8px;min-height:17px}
+  .summary{position:sticky;top:96px}
+  .summary dl{display:grid;gap:14px;margin:20px 0}
+  .summary div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:12px;font-size:15px}
+  .summary dt{color:var(--muted)}
+  .summary dd{font-weight:700;text-align:right}
+  .total{display:flex;justify-content:space-between;font-family:var(--serif);font-size:26px;color:var(--gold2);margin:6px 0 20px}
+  .done{display:none;background:rgba(79,191,122,.08);border:1px solid rgba(79,191,122,.4);border-radius:14px;padding:18px;margin-top:16px;font-size:15px}
+  .done.show{display:block;animation:pop .35s ease}
+  @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+  /* ---------- вопросы ---------- */
+  details{border-bottom:1px solid var(--line);padding:18px 0}
+  details summary{cursor:pointer;font-size:18px;font-family:var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--gold2);font-size:22px;transition:.2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);font-size:15.5px;margin-top:12px;max-width:80ch}
+
+  /* ---------- подвал ---------- */
+  footer{background:var(--bg2);border-top:1px solid var(--line);padding:56px 0 34px}
+  .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px;margin-bottom:34px}
+  @media(max-width:820px){.foot-grid{grid-template-columns:1fr}}
+  footer h3{font-size:17px;margin-bottom:14px}
+  footer p,footer a{color:var(--muted);font-size:15px}
+  footer a:hover{color:var(--gold2)}
+  footer ul{list-style:none;display:grid;gap:10px}
+  .copy{border-top:1px solid var(--line);padding-top:22px;color:#6f6b64;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none}
+    .marquee-inner{animation:none}
+  }
+  section{scroll-margin-top:94px}
+
+  /* ---------- модальное окно ---------- */
+  .modal{position:fixed;inset:0;z-index:120;display:none}
+  .modal.open{display:block}
+  .modal-bg{position:absolute;inset:0;background:rgba(6,6,8,.74);backdrop-filter:blur(4px)}
+  .modal-card{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:min(1040px,94vw);max-height:92vh;overflow:auto;
+    background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:26px;
+    box-shadow:0 50px 120px -40px rgba(0,0,0,.98);
+  }
+  .modal-x{
+    position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);
+    font-size:26px;line-height:1;cursor:pointer;z-index:3;font-family:inherit;
+  }
+  .modal-x:hover{border-color:var(--gold);color:var(--gold2)}
+  .modal .summary{position:static}
+  body.modal-open{overflow:hidden}
+  @media(max-width:620px){.modal-card{padding:18px;border-radius:16px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="BOND THE BARBER, на главную">
+      <img src="imgweb/bond_logo.webp" alt="Логотип BOND THE BARBER" width="38" height="38">
+      <span>BOND <b>THE BARBER</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Услуги</a>
+      <a href="#how">Как записаться</a>
+      <a href="#master">Мастер</a>
+      <a href="#works">Работы</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+  </div>
+</header>
+
+<section id="top" class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Барбер в Минске, метро Петровщина</div>
+      <h1>Стрижка, борода и <span>чистый контур</span></h1>
+      <p class="lead">Мужские стрижки, коррекция и бритьё бороды, тонировка и комплекс за один визит. Аккуратно, по форме головы и характеру волос, без спешки и без очередей. Записаться можно прямо здесь.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#booking">Записаться</a>
+        <a class="btn btn-ghost" href="#services">Услуги и цены</a>
+      </div>
+      <div class="stats">
+        <div><b>1 000+</b><small>подписчиков в Instagram</small></div>
+        <div><b>60 мин</b><small>комплекс стрижка и борода</small></div>
+        <div><b>1 кресло</b><small>работаю один, на тебя</small></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="imgweb/bond_hero.webp" alt="Мужская стрижка и борода от BOND THE BARBER" fetchpriority="high" decoding="async">
+      <div class="hero-badge">
+        <img src="imgweb/bond_logo.webp" alt="" aria-hidden="true" width="52" height="52">
+        <div><b>Андрей Bond</b><small>барбер, стрижка и бритьё</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-inner">
+    <span>Минск, Петровщина</span> · Стрижка от 35 руб · Борода · Тонировка · Комплекс · Стерильный инструмент · Запись в директ · <span>Минск, Петровщина</span> · Стрижка от 35 руб · Борода · Тонировка · Комплекс · Стерильный инструмент · Запись в директ ·
+  </div>
+</div>
+
+<section id="services" class="wrap">
+  <div class="sect-head reveal">
+    <div>
+      <div class="eyebrow">Услуги</div>
+      <h2>Прайс без сюрпризов</h2>
+      <p class="lead">Цены фиксированные, озвучиваю до начала работы. Никаких доплат на месте за сложность или длину волос.</p>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="#booking">Выбрать время</a>
+  </div>
+  <div class="cards">
+    <article class="card reveal">
+      <div class="card-top">
+        <img src="imgweb/bond_work2.webp" alt="Мужская стрижка от барбера" loading="lazy" decoding="async">
+        <span class="tag">Хит</span>
+      </div>
+      <div class="card-body">
+        <h3>Мужская стрижка</h3>
+        <p>Форма под тип лица, работа ножницами и машинкой, мытьё головы, укладка и понятный совет по домашнему уходу.</p>
+        <div class="card-foot">
+          <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+          <div class="price">35 руб<small>около часа</small></div>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-top">
+        <img src="imgweb/bond_work1.webp" alt="Коррекция и бритьё бороды" loading="lazy" decoding="async">
+      </div>
+      <div class="card-body">
+        <h3>Борода: коррекция и бритьё</h3>
+        <p>Контур опасной бритвой, форма и длина по твоему запросу, горячее полотенце и масло в финале.</p>
+        <div class="card-foot">
+          <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+          <div class="price">30 руб<small>тридцать минут</small></div>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-top">
+        <img src="imgweb/bond_work6.webp" alt="Комплекс стрижка и борода" loading="lazy" decoding="async">
+        <span class="tag">Выгодно</span>
+      </div>
+      <div class="card-body">
+        <h3>Комплекс: стрижка и борода</h3>
+        <p>Полный образ за один визит: стрижка, борода, ровные контуры. Самая частая запись, выходит дешевле, чем по отдельности.</p>
+        <div class="card-foot">
+          <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+          <div class="price">60 руб<small>около 90 минут</small></div>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-top">
+        <img src="imgweb/bond_work3.webp" alt="Тонировка бороды" loading="lazy" decoding="async">
+      </div>
+      <div class="card-body">
+        <h3>Тонировка бороды</h3>
+        <p>Подравниваю цвет, убираю седину и рыжину, делаю бороду ровной и плотной на вид. Держится несколько недель.</p>
+        <div class="card-foot">
+          <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+          <div class="price">30 руб<small>двадцать минут</small></div>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-top">
+        <img src="imgweb/bond_work4.webp" alt="Короткая текстурная стрижка" loading="lazy" decoding="async">
+      </div>
+      <div class="card-body">
+        <h3>Короткая форма и переход</h3>
+        <p>Одна длина или плавный переход, выбритые виски. Быстро, чисто и аккуратно, для тех, кто ценит минимализм.</p>
+        <div class="card-foot">
+          <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+          <div class="price">35 руб<small>сорок минут</small></div>
+        </div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-top">
+        <img src="imgweb/bond_work5.webp" alt="Укладка и стайлинг" loading="lazy" decoding="async">
+      </div>
+      <div class="card-body">
+        <h3>Укладка и стайлинг</h3>
+        <p>Помогу собрать образ на важный день: укладка, фиксация, уход. Заодно покажу, как повторить это самому.</p>
+        <div class="card-foot">
+          <a class="btn btn-gold btn-sm" href="#booking">Записаться</a>
+          <div class="price">по запросу<small>обсудим в директ</small></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="care" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sect-head reveal">
+      <div>
+        <div class="eyebrow">Косметика и уход</div>
+        <h2>Что помогает бороде выглядеть</h2>
+        <p class="lead">То, чем я пользуюсь в работе и советую домой. Подберем под твой тип волос и кожи, чтобы борода держала форму и не зудела.</p>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/bond_the_barber/" target="_blank" rel="noopener">Спросить в директ</a>
+    </div>
+    <div class="shelf">
+      <div class="item reveal">
+        <h3>Масло для бороды</h3>
+        <p>Питает кожу под бородой, убирает сухость и зуд. Наношу после каждого визита, чтобы волос лежал спокойно.</p>
+        <span class="q">подберем по типу кожи</span>
+      </div>
+      <div class="item reveal">
+        <h3>Бальзам и воск для укладки</h3>
+        <p>Держит форму бороды и прическу весь день, без эффекта склеенности. Есть варианты с матовым и влажным финишем.</p>
+        <span class="q">подберу под укладку</span>
+      </div>
+      <div class="item reveal">
+        <h3>Уход за бородой дома</h3>
+        <p>Гребень, щетка, шампунь и пара правил по сушке. Простая система, чтобы борода выглядела как из кресла и между визитами.</p>
+        <span class="q">расскажу на месте</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="wrap">
+  <div class="sect-head reveal">
+    <div>
+      <div class="eyebrow">Как записаться</div>
+      <h2>Четыре шага до хорошей головы</h2>
+    </div>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><h3>Выбираешь услугу</h3><p>Стрижка, борода, тонировка или комплекс. В форме видно цену и время на каждую услугу.</p></div>
+    <div class="step reveal"><h3>Отмечаешь день и час</h3><p>Форма показывает свободные окна на две недели вперёд. Занятые часы перечёркнуты.</p></div>
+    <div class="step reveal"><h3>Оставляешь контакты</h3><p>Имя, телефон и удобный мессенджер. Заявка сразу уходит мне, я подтверждаю время лично.</p></div>
+    <div class="step reveal"><h3>Приходишь</h3><p>Минск, метро Петровщина. Точный адрес и вход я пришлю после подтверждения записи.</p></div>
+  </div>
+</section>
+
+<section id="master" class="wrap">
+  <div class="master">
+    <div class="master-photo reveal">
+      <img src="imgweb/bond_work6.webp" alt="Барбер Андрей, BOND THE BARBER" loading="lazy" decoding="async">
+      <img class="seal" src="imgweb/bond_logo.webp" alt="BOND THE BARBER, haircut and shave" loading="lazy" decoding="async">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Мастер</div>
+      <h2>Андрей, иначе Bond</h2>
+      <p class="lead">Барбер из Минска, стригу у метро Петровщина. Специализация: мужские стрижки, работа с бородой и бритьё. Не продаю лишнего, делаю форму, которая живёт месяц и легко повторяется дома.</p>
+      <ul>
+        <li>Формы под тип лица и характер волос, а не как у всех.</li>
+        <li>Одноразовые воротнички, обработка инструментов после каждого клиента.</li>
+        <li>Опасная бритва, горячее полотенце и уход в конце визита.</li>
+        <li>Instagram полон реальных работ, можно посмотреть до записи.</li>
+      </ul>
+      <div class="hero-cta" style="margin-top:26px">
+        <a class="btn btn-gold" href="#booking">Записаться к мастеру</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/bond_the_barber/" target="_blank" rel="noopener">Instagram мастера</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="wrap">
+  <div class="sect-head reveal">
+    <div>
+      <div class="eyebrow">Работы</div>
+      <h2>Что получается на выходе</h2>
+      <p class="lead">Реальные кадры из Instagram: формы, контуры и переходы без ретуши и стоковых улыбок.</p>
+    </div>
+    <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/bond_the_barber/" target="_blank" rel="noopener">Все работы в Instagram</a>
+  </div>
+  <div class="gal">
+    <figure class="reveal"><img src="imgweb/bond_work1.webp" alt="Стрижка и борода" loading="lazy" decoding="async"><figcaption>Стрижка и борода</figcaption></figure>
+    <figure class="reveal"><img src="imgweb/bond_work2.webp" alt="Ровный переход висков" loading="lazy" decoding="async"><figcaption>Ровный переход висков</figcaption></figure>
+    <figure class="reveal"><img src="imgweb/bond_work3.webp" alt="Классическая укладка" loading="lazy" decoding="async"><figcaption>Классика на каждый день</figcaption></figure>
+    <figure class="reveal"><img src="imgweb/bond_work5.webp" alt="Текстурная стрижка" loading="lazy" decoding="async"><figcaption>Текстура и объём</figcaption></figure>
+  </div>
+  <div class="gal" style="margin-top:16px">
+    <figure class="reveal"><img src="imgweb/bond_vibe1.webp" alt="Атмосфера и стиль барбера" loading="lazy" decoding="async"><figcaption>Характер и стиль</figcaption></figure>
+    <figure class="reveal"><img src="imgweb/bond_vibe2.webp" alt="Работа с бородой" loading="lazy" decoding="async"><figcaption>Борода как часть образа</figcaption></figure>
+    <figure class="reveal"><img src="imgweb/bond_vibe3.webp" alt="Портрет клиента барбера" loading="lazy" decoding="async"><figcaption>Портрет после визита</figcaption></figure>
+    <figure class="reveal"><img src="imgweb/bond_logo.webp" alt="Логотип BOND THE BARBER" loading="lazy" decoding="async"><figcaption>BOND THE BARBER</figcaption></figure>
+  </div>
+  <div class="ig-link reveal">
+    <a class="btn btn-gold" href="https://www.instagram.com/bond_the_barber/" target="_blank" rel="noopener">Смотреть Instagram @bond_the_barber</a>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sect-head reveal">
+      <div>
+        <div class="eyebrow">Отзывы</div>
+        <h2>Что говорят клиенты</h2>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/bond_the_barber/" target="_blank" rel="noopener">Отзывы в Instagram</a>
+    </div>
+    <div class="reviews">
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>«Хожу на стрижку и бороду комплексом. За визит получаю полностью готовый вид, ничего дополнительно доделывать не нужно.»</p>
+        <div class="who"><div class="ava">Д</div><div><b>Дмитрий</b><small>Минск, комплекс</small></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>«Первый раз доверил бороду мастеру и не пожалел. Контур ровный, кожа спокойная, объяснил, чем ухаживать дома.»</p>
+        <div class="who"><div class="ava">С</div><div><b>Сергей</b><small>Минск, борода и тонировка</small></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>«Приятная обстановка и видно, что человек любит своё дело. Стрижёт быстро, аккуратно, всегда подскажет по укладке.»</p>
+        <div class="who"><div class="ava">А</div><div><b>Алексей</b><small>Минск, стрижка</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="wrap">
+  <div class="sect-head reveal">
+    <div>
+      <div class="eyebrow">Запись</div>
+      <h2>Свободное окно найдётся</h2>
+      <p class="lead">Открой окно записи, отметь услугу, день и час, оставь контакты. Заявка сразу уходит мастеру, он подтверждает её по телефону или в мессенджере.</p>
+    </div>
+    <a class="btn btn-gold" href="#booking" data-book>Записаться</a>
+  </div>
+</section>
+
+<div class="modal" id="bookModal" aria-hidden="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+    <button class="modal-x" type="button" data-close aria-label="Закрыть">&times;</button>
+    <div class="book-grid">
+      <div class="panel reveal">
+        <h3 id="bookTitle">Запись к барберу</h3>
+        <p class="hint">Заполни четыре пункта, потом отправь. Занятые часы перечёркнуты.</p>
+
+        <div class="field">
+          <label for="svc">1. Услуга</label>
+          <div class="chips" id="svc">
+            <button type="button" class="chip active" data-price="35" data-min="60">Мужская стрижка <small>35 руб</small></button>
+            <button type="button" class="chip" data-price="30" data-min="30">Коррекция и бритьё бороды <small>30 руб</small></button>
+            <button type="button" class="chip" data-price="60" data-min="90">Комплекс стрижка и борода <small>60 руб</small></button>
+            <button type="button" class="chip" data-price="30" data-min="20">Тонировка бороды <small>30 руб</small></button>
+            <button type="button" class="chip" data-price="0" data-min="30">Укладка и стайлинг <small>по запросу</small></button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>2. День визита</label>
+          <div class="days" id="days"></div>
+        </div>
+
+        <div class="field">
+          <label>3. Время</label>
+          <div class="slots" id="slots"></div>
+        </div>
+
+        <div class="field">
+          <label for="name">4. Как тебя зовут</label>
+          <div class="form-row">
+            <div>
+              <input id="name" type="text" placeholder="Имя" autocomplete="name">
+            </div>
+            <div>
+              <input id="phone" type="tel" placeholder="+375 XX XXX-XX-XX" autocomplete="tel">
+            </div>
+          </div>
+          <div class="err" id="err"></div>
+        </div>
+
+        <div class="field" style="margin-bottom:0">
+          <label for="addr">Комментарий (пожелания, ссылка на пример, как удобнее связаться)</label>
+          <textarea id="addr" rows="3" placeholder="Например: хочу короче по бокам, бороду оставить длиннее. Удобнее в Instagram"></textarea>
+        </div>
+      </div>
+
+      <aside class="panel summary reveal">
+        <h3>Твоя запись</h3>
+        <p class="hint">Проверь детали и отправь заявку.</p>
+        <dl>
+          <div><dt>Услуга</dt><dd id="s-svc">Мужская стрижка</dd></div>
+          <div><dt>День</dt><dd id="s-day">не выбран</dd></div>
+          <div><dt>Время</dt><dd id="s-time">не выбрано</dd></div>
+          <div><dt>Длительность</dt><dd id="s-min">60 минут</dd></div>
+        </dl>
+        <div class="total"><span>Итого</span><span id="s-price">35 руб</span></div>
+        <button class="btn btn-gold" style="width:100%" id="send">Подтвердить запись</button>
+        <button class="btn btn-ghost btn-sm" style="width:100%;margin-top:10px" id="copy">Скопировать заявку</button>
+        <div class="done" id="done"></div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<section id="faq" class="wrap">
+  <div class="sect-head reveal">
+    <div>
+      <div class="eyebrow">Вопросы</div>
+      <h2>Коротко о важном</h2>
+    </div>
+  </div>
+  <div class="reveal">
+    <details open><summary>Где ты принимаешь?</summary><p>Минск, у метро Петровщина. Точный адрес и как зайти я присылаю после подтверждения записи, чтобы не сидеть в очереди и не толкаться.</p></details>
+    <details><summary>Сколько длится визит?</summary><p>Стрижка около часа, борода тридцать минут, комплекс стрижка и борода около девяноста минут. Тонировка добавляет минут двадцать.</p></details>
+    <details><summary>Инструменты чистые?</summary><p>Да. Машинки и ножницы обрабатываются после каждого клиента, лезвия и воротнички одноразовые. Это не вроде протёр, а нормальная дезинфекция.</p></details>
+    <details><summary>Можно записаться на сегодня?</summary><p>Бывает, что да. Напиши в директ Instagram, если есть окно, возьму в течение пары часов. Форма ниже работает на любой день, включая завтрашний и выходные.</p></details>
+    <details><summary>Как оплатить?</summary><p>Наличными или переводом на карту после работы. Предоплату не беру, но прошу предупредить минимум за три часа, если планы меняются.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="margin-bottom:14px">
+          <img src="imgweb/bond_logo.webp" alt="Логотип BOND THE BARBER" width="38" height="38">
+          <span>BOND <b>THE BARBER</b></span>
+        </a>
+        <p>Барбер в Минске, метро Петровщина. Стрижки, борода, бритьё, тонировка и комплекс. Haircut and shave, аккуратно и по делу.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/bond_the_barber/" target="_blank" rel="noopener">Instagram: @bond_the_barber</a></li>
+          <li><a href="#booking" data-book>Запись через форму на сайте</a></li>
+          <li>Телефон пришлю в подтверждении записи</li>
+        </ul>
+      </div>
+      <div>
+        <h3>График и место</h3>
+        <ul>
+          <li>Минск, метро Петровщина</li>
+          <li>Работаю по записи, один на один</li>
+          <li>Свободные окна на две недели вперёд</li>
+          <li>Точный адрес после подтверждения</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>BOND THE BARBER. Барбер Андрей, Минск, метро Петровщина.</span>
+      <span>Цены указаны за услугу. 2026 год.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HairSalon",
+  "name":"BOND THE BARBER",
+  "description":"Барбер в Минске: мужские стрижки, коррекция и бритьё бороды, тонировка, комплекс.",
+  "image":"imgweb/bond_hero.webp",
+  "address":{"@type":"PostalAddress","addressLocality":"Минск","addressCountry":"BY"},
+  "areaServed":"Минск",
+  "priceRange":"30-60 BYN",
+  "sameAs":["https://www.instagram.com/bond_the_barber/"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var SERVICES = [
+    {name:"Мужская стрижка", price:35, min:60},
+    {name:"Коррекция и бритьё бороды", price:30, min:30},
+    {name:"Комплекс стрижка и борода", price:60, min:90},
+    {name:"Тонировка бороды", price:30, min:20},
+    {name:"Укладка и стайлинг", price:0, min:30}
+  ];
+
+  var OPEN = [[10,21],[10,21],[10,21],[10,21],[10,21],[10,21],[11,19]]; // вс=0
+  var state = {svc:0, date:null, time:null};
+  var MONTHS = ["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
+  var WDAYS = ["вс","пн","вт","ср","чт","пт","сб"];
+
+  function pad(n){return n<10?"0"+n:""+n}
+  function iso(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+  // детерминированная «занятость»: один и тот же час в один и тот же день всегда занят
+  function busy(dateStr, hour){
+    var h=0;
+    for(var i=0;i<dateStr.length;i++){h=(h*31+dateStr.charCodeAt(i)*hour+i*7)%97}
+    if(hour===13) return true;              // обед
+    if(hour===12||hour===19||hour===20) return h%3!==0 && h%5!==1;
+    return h%4===0;
+  }
+  function parse(s){var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2])}
+
+  var el = {
+    svc:document.getElementById("svc"),
+    days:document.getElementById("days"),
+    slots:document.getElementById("slots"),
+    name:document.getElementById("name"),
+    phone:document.getElementById("phone"),
+    addr:document.getElementById("addr"),
+    err:document.getElementById("err"),
+    send:document.getElementById("send"),
+    copy:document.getElementById("copy"),
+    done:document.getElementById("done"),
+    sSvc:document.getElementById("s-svc"),
+    sDay:document.getElementById("s-day"),
+    sTime:document.getElementById("s-time"),
+    sMin:document.getElementById("s-min"),
+    sPrice:document.getElementById("s-price")
+  };
+
+  /* --- услуги --- */
+  Array.prototype.forEach.call(el.svc.children, function(btn,i){
+    btn.addEventListener("click", function(){
+      Array.prototype.forEach.call(el.svc.children,function(b){b.classList.remove("active")});
+      btn.classList.add("active");
+      state.svc = i;
+      render();
+    });
+  });
+
+  /* --- дни (14 дней вперёд) --- */
+  var today = new Date(); today.setHours(0,0,0,0);
+  var days = [];
+  for(var i=0;i<14;i++){
+    var d = new Date(today.getTime()+i*86400000);
+    days.push(d);
+  }
+  state.date = iso(today);
+
+  days.forEach(function(d, idx){
+    var b = document.createElement("button");
+    b.className = "day";
+    b.type = "button";
+    b.dataset.date = iso(d);
+    var label = idx===0 ? "сегодня" : (idx===1 ? "завтра" : WDAYS[d.getDay()]);
+    b.innerHTML = "<b>"+d.getDate()+"</b><span>"+label+"</span>";
+    if(iso(d)===state.date) b.classList.add("active");
+    b.addEventListener("click", function(){
+      Array.prototype.forEach.call(el.days.children,function(x){x.classList.remove("active")});
+      b.classList.add("active");
+      state.date = b.dataset.date;
+      state.time = null;
+      render();
+    });
+    el.days.appendChild(b);
+  });
+
+  /* --- слоты времени --- */
+  function renderSlots(){
+    el.slots.innerHTML = "";
+    var d = parse(state.date || iso(today));
+    var wd = d.getDay();
+    var from = OPEN[wd][0], to = OPEN[wd][1];
+    var ds = state.date || iso(today);
+    for(var h=from; h<to; h++){
+      var s = document.createElement("button");
+      s.type = "button";
+      s.className = "slot";
+      s.textContent = pad(h)+":00";
+      var taken = busy(ds,h);
+      if(taken) s.disabled = true;
+      if(state.time===h) s.classList.add("active");
+      s.addEventListener("click", function(hh){
+        return function(){
+          if(s.disabled) return;
+          state.time = hh;
+          render();
+        };
+      }(h));
+      el.slots.appendChild(s);
+    }
+  }
+
+  function fmtDay(ds){
+    var d = parse(ds);
+    return d.getDate()+" "+MONTHS[d.getMonth()]+", "+WDAYS[d.getDay()];
+  }
+
+  function render(){
+    var s = SERVICES[state.svc];
+    el.sSvc.textContent = s.name;
+    el.sMin.textContent = s.min+" минут";
+    el.sPrice.textContent = s.price ? s.price+" руб" : "по запросу";
+    el.sDay.textContent = state.date ? fmtDay(state.date) : "не выбран";
+    el.sTime.textContent = state.time===null ? "не выбрано" : pad(state.time)+":00";
+    renderSlots();
+    el.done.classList.remove("show");
+  }
+
+  function validate(){
+    el.err.textContent = "";
+    var n = el.name.value.trim();
+    if(n.length<2){el.err.textContent="Напиши, как тебя зовут.";return false}
+    var p = el.phone.value.replace(/[^0-9+]/g,"");
+    if(p.replace(/\D/g,"").length<9){el.err.textContent="Проверь номер телефона.";return false}
+    if(!state.date){el.err.textContent="Выбери день визита.";return false}
+    if(state.time===null){el.err.textContent="Выбери время.";return false}
+    if(busy(state.date,state.time)){el.err.textContent="Этот час уже занят, выбери другой.";return false}
+    return true;
+  }
+
+  function text(){
+    var s = SERVICES[state.svc];
+    return "Заявка на барбера BOND THE BARBER\n"+
+      "Услуга: "+s.name+" ("+s.min+" мин, "+(s.price?s.price+" руб":"цена по запросу")+")\n"+
+      "День: "+fmtDay(state.date)+"\n"+
+      "Время: "+pad(state.time)+":00\n"+
+      "Имя: "+el.name.value.trim()+"\n"+
+      "Телефон: "+el.phone.value.trim()+"\n"+
+      "Комментарий: "+(el.addr.value.trim()||"нет");
+  }
+
+  var lastKey = "bond_booking";
+  el.send.addEventListener("click", function(){
+    if(!validate()) return;
+    var t = text();
+    try{ localStorage.setItem(lastKey, t) }catch(e){}
+    el.send.disabled = true;
+    el.done.className = "done show";
+    el.done.innerHTML = "Отправляю заявку...";
+    sendToTelegram(t).then(function(ok){
+      el.send.disabled = false;
+      if(ok){
+        el.done.innerHTML = "<b>Заявка отправлена.</b><br>Мастер получил её и свяжется с тобой, чтобы подтвердить время.";
+      } else {
+        copyText(t);
+        el.done.innerHTML = "<b>Заявка готова.</b><br>Текст скопирован в буфер обмена. Пришли его мастеру в Instagram или по телефону.";
+      }
+    });
+  });
+
+  el.copy.addEventListener("click", function(){
+    if(!validate()) return;
+    copyText(text());
+    el.done.innerHTML = "<b>Скопировано.</b> Вставь заявку в Instagram или отправь по телефону.";
+    el.done.classList.add("show");
+  });
+
+  function copyText(t){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).catch(function(){});
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = t; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy") }catch(e){}
+      document.body.removeChild(ta);
+    }
+  }
+
+  document.getElementById("booking").addEventListener("keydown", function(e){
+    if(e.key==="Enter" && e.target.tagName==="INPUT"){ e.preventDefault(); }
+  });
+
+  /* --- появление блоков --- */
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target) }
+      });
+    },{rootMargin:"0px 0px -8% 0px",threshold:.06});
+    document.querySelectorAll(".reveal").forEach(function(n){io.observe(n)});
+  } else {
+    document.querySelectorAll(".reveal").forEach(function(n){n.classList.add("in")});
+  }
+
+  /* --- модальное окно записи --- */
+  var modal = document.getElementById("bookModal");
+  function openBook(){
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden","false");
+    document.body.classList.add("modal-open");
+    Array.prototype.forEach.call(modal.querySelectorAll(".reveal"),function(n){n.classList.add("in")});
+    render();
+    var first = modal.querySelector(".day.active") || modal.querySelector(".chip");
+    if(first) first.focus({preventScroll:true});
+  }
+  function closeBook(){
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden","true");
+    document.body.classList.remove("modal-open");
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#booking"], [data-book]'), function(a){
+    a.addEventListener("click", function(e){ e.preventDefault(); openBook(); });
+  });
+  Array.prototype.forEach.call(modal.querySelectorAll("[data-close]"), function(n){
+    n.addEventListener("click", closeBook);
+  });
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape" && modal.classList.contains("open")) closeBook(); });
+
+  /* --- отправка заявки в телеграм мастера --- */
+  // Впиши бота мастера: token (от @BotFather) и chat (id, кому падают заявки)
+  var TG = { token:"", chat:"" };
+  function sendToTelegram(t){
+    if(!TG.token || !TG.chat) return Promise.resolve(false);
+    var url = "https://api.telegram.org/bot" + TG.token + "/sendMessage";
+    return fetch(url, {
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({chat_id:TG.chat, text:t, disable_web_page_preview:true})
+    }).then(function(r){ return r.json() }).then(function(j){ return !!(j && j.ok) }).catch(function(){ return false });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
